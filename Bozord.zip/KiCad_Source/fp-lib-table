@@ -1,4 +1,0 @@
-(fp_lib_table
-	(version 7)
-	(lib (name "mik32") (type "KiCad") (uri "C:/Users/user/Downloads/KiCad_MIK32_rev1/KiCad_rev1/footprints/mik32.pretty") (options "") (descr ""))
-)
